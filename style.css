@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  z-index: 2;
+}
+
+h1 {
+  color: #ff3366;
+  margin-bottom: 20px;
+}
+
+#reason {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 25px;
+  min-height: 60px;
+}
+
+button {
+  background: #ff3366;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 5px 0;
+}
+
+button:hover {
+  background: #e62e5c;
+}
+
+/* ❤️ Floating Hearts */
+.hearts span, .flowers span {
+  position: absolute;
+  bottom: -50px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+.flowers span {
+  font-size: 24px;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
